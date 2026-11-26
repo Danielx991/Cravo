@@ -1,0 +1,71 @@
+☕ CRAVO – Verbale della Riunione
+Informazioni generali
+Dettaglio	Descrizione
+Data	19/11/2026
+Orario	11:20 – 13:00
+Modalità / Luogo	In presenza
+Presenti	Daniel Salafia, Shaima Alraeeini, Qingrong Villafiorita
+Verbalizzante	Daniel Salafia, Shaima Alraeeini, Qingrong Villafiorita
+1. Scelta del progetto e ambito
+
+Dopo aver valutato le diverse proposte emerse, il team ha deciso di sviluppare un progetto e-commerce dedicato al settore Torrefazione Artigianale & Specialty Coffee.
+
+La piattaforma sarà orientata alla vendita di diverse tipologie di caffè, tra cui:
+
+Miscele in grani.
+Caffè monorigine in grani.
+Caffè macinato.
+Accessori per l'estrazione e la preparazione del caffè.
+
+L'obiettivo principale è realizzare un negozio online moderno, intuitivo e facilmente navigabile, offrendo agli utenti un'esperienza di acquisto semplice e piacevole.
+
+2. Naming e Brand Identity
+
+Il gruppo ha effettuato una sessione di brainstorming per individuare un nome originale e coerente con il settore di riferimento.
+
+Al termine della discussione, è stato scelto ufficialmente il nome CRAVO per il brand del progetto.
+
+Nei prossimi incontri verrà definita l'identità visiva del marchio, concentrandosi sui seguenti elementi:
+
+Palette colori.
+Tipografia.
+Stile grafico.
+Tono di voce e comunicazione del brand.
+3. Organizzazione del team e assegnazione dei ruoli
+
+Pur mantenendo un approccio collaborativo durante lo sviluppo generale del codice, i membri del team hanno definito le proprie aree di riferimento e responsabilità.
+
+Componente	Ruolo	Ambito di competenza
+Daniel Salafia	Risolutore tecnico/creativo	Sviluppo frontend e architettura
+Qingrong Villafiorita	Risolutore tecnico/creativo	Sviluppo backend e logica applicativa
+Shaima Alraeeini	Collaboratore flessibile	UI/UX design, gestione catalogo e supporto trasversale al codice
+
+Tutti i componenti contribuiranno attivamente allo sviluppo e alla realizzazione del progetto, collaborando nelle diverse fasi di lavoro.
+
+4. Metodologia di lavoro e strumenti
+
+Per garantire una collaborazione organizzata ed efficace, il team ha individuato alcune attività da definire nei prossimi incontri.
+
+Allineamenti
+
+Verranno stabiliti giorni fissi per organizzare briefing settimanali, durante i quali il gruppo potrà:
+
+Condividere gli aggiornamenti sul progetto.
+Verificare i progressi raggiunti.
+Discutere eventuali problemi.
+Pianificare le attività successive.
+Versionamento
+
+Il team sceglierà il workflow Git più adatto alle proprie esigenze e creerà un repository condiviso su GitHub.
+
+Al repository verrà aggiunta anche la docente, così da consentire il monitoraggio dell'avanzamento del progetto.
+
+5. Prossimi passi – Action Items
+
+Entro la prossima riunione, il team si impegna a completare le seguenti attività:
+
+Requisiti funzionali: definire le principali funzionalità dell'e-commerce, come filtri dei prodotti, carrello e scheda prodotto.
+Design e wireframe: abbozzare lo stile grafico, scegliere i colori principali e realizzare i primi wireframe.
+Catalogo prodotti: selezionare i prodotti iniziali da inserire nel catalogo del negozio online.
+
+Verbale della riunione del team CRAVO – Progetto E-commerce.
