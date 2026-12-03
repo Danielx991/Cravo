@@ -1,22 +1,33 @@
-## La storia del nome CRAVO
+# CRAVO — World Coffee
 
-Abbiamo scelto il nome **CRAVO** perché cercavamo un nome moderno, elegante e facile da ricordare, capace di rappresentare l'identità del nostro marchio.
+CRAVO è un progetto e-commerce didattico dedicato alla scoperta delle culture e delle origini del caffè nel mondo.
 
-Il nome si ispira alla parola inglese *"crave"*, che significa desiderare intensamente qualcosa. Abbiamo scelto questo riferimento perché, per noi, il caffè non è soltanto una bevanda, ma un piccolo piacere quotidiano che accompagna momenti speciali.
+## Idea del progetto
+Il sito propone un viaggio tra Paesi e tradizioni del caffè. L'utente può esplorare le origini, conoscere le caratteristiche dei prodotti e acquistare diverse selezioni in un unico negozio online.
 
-La lettera finale **"O"** rende il nome più originale, distintivo e piacevole da pronunciare.
+## Tecnologie
+- HTML5
+- CSS3 (Flexbox, Grid e media query)
+- JavaScript vanilla
+- localStorage per salvare il carrello
 
-Con **CRAVO** vogliamo trasmettere la passione per il caffè di qualità, l'attenzione ai dettagli e il desiderio di offrire un'esperienza speciale a ogni cliente.
+## Funzionalità
+- Sezione introduttiva e identità del marchio CRAVO
+- Sezione "Esplora le origini" con Paesi selezionabili
+- Catalogo di 12 prodotti caricato da un array JavaScript
+- Ricerca per nome, Paese, regione e descrizione
+- Filtro per Paese e ordinamento per prezzo/nome
+- Finestra con dettagli, origine, tipo e tostatura del prodotto
+- Carrello con quantità, rimozione, subtotale, spedizione e totale
+- Persistenza del carrello con localStorage
+- Checkout con validazione dei campi e conferma dimostrativa
+- Layout responsive per computer, tablet e smartphone
 
-### Il nostro motto
-
-**Più di un caffè, un desiderio.**
-
-### La nostra identità
-
-- **Modernità:** un marchio giovane e contemporaneo.
-- **Eleganza:** uno stile raffinato e curato.
-- **Autenticità:** passione per il caffè artigianale e di alta qualità.
-- **Unicità:** ogni tazza deve diventare un'esperienza speciale.
+## Paesi rappresentati
+Brasile, Colombia, Etiopia, Giappone, Guatemala, India, Indonesia, Italia, Kenya, Turchia, Vietnam e Yemen.
 
 
+## Identità del marchio
+CRAVO si ispira alla parola inglese "crave", che significa desiderare intensamente qualcosa. Il marchio vuole raccontare il desiderio di scoprire il mondo attraverso il caffè.
+
+**Motto:** Il mondo in una tazza.
