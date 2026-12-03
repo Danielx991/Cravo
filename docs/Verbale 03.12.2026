@@ -1,0 +1,35 @@
+Data: 03/12/2026
+Orario di lavoro: 11.20 - 13.00
+Modalità / Luogo: In presenza
+Presenti: Daniel Salafia, Shaima Alraeeini, Qingrong Villafiorita
+Verbalizzante: Qingrong Villafiorita
+ Verbale di Riunione — CRAVO (Progetto E-Commerce)
+ 1. Definizione dei requisiti principali dell'e-commerce
+Il team ha stabilito le specifiche tecniche e funzionali della piattaforma CRAVO (settore Torrefazione Artigianale & Specialty Coffee), progettata con approccio mobile-first e tempi di caricamento inferiori a 2,5 secondi.
+- Requisiti Funzionali: Catalogo categorizzato a 2 livelli con schede prodotto dettagliate (immagini HD/WebP, varianti di macinatura e formato, giacenze in tempo reale), ricerca predittiva e filtri avanzati. Il flusso d'acquisto prevede carrello persistente, Guest Checkout, calcolo automatico di spedizioni e IVA, codici sconto e pagamenti tramite gateway sicuri. È inclusa un'area utente (storico ordini, tracking, wishlist, resi) e un pannello back-office per gestione ordini, etichette corriere e fatturazione elettronica.
+- Requisiti Non Funzionali e Normativi: Protocollo HTTPS, conformità PCI-DSS e pieno adeguamento alla normativa europea e italiana, con banner cookie preventivo (GDPR), diritto di recesso entro 14 giorni e applicazione della Direttiva Omnibus (esposizione del prezzo più basso degli ultimi 30 giorni in caso di sconti).
+
+ 2. Abbozzo stile grafico, palette colori e primi wireframe
+Per l'identità visiva di CRAVO è stato definito uno stile Minimal-Funzionale (Clean UI) con ampio spazio bianco, griglia a 12 colonne su desktop, layout a 2 colonne su mobile, bordi arrotondati e font Google Plus Jakarta Sans (titoli e prezzi) abbinato a Inter (testi).
+- Palette Colori:
+  - Sfondo Primario: Beige crema
+  - Testi, Icone e Pulsanti: Marrone caffè
+  - Elementi importanti e Prezzi: Oro caldo
+  - Schede dei Prodotti, Finestre dei Dettagli e Alcune Aree di Contenuto: Bianco 
+  - Titoli: Marrone scuro
+- Wireframe: Sono stati abbozzati gli schemi strutturali mobile-first per Homepage, Scheda Prodotto e Check Out rapido su schermata singola.
+
+ 3. Selezione prodotti iniziali da inserire nel catalogo
+Per il lancio (MVP da 15–20 referenze) il catalogo iniziale di CRAVO (miscele, monorigini in grani o macinato e accessori per l'estrazione) sarà bilanciato tra prodotti civetta (entry-level per favorire il primo acquisto), prodotti core (best-seller con equilibrio tra domanda e margine) e bundle/alto margine (per aumentare lo scontrino medio e ammortizzare la spedizione gratuita), limitando inizialmente le varianti complesse per prevenire rotture di stock.
+- Struttura Dati: Ogni prodotto nel dataset iniziale include SKU, Titolo SEO, Categoria, Prezzo IVA inclusa, Prezzo più basso ultimi 30 giorni, Stock, Peso e almeno 3 immagini ottimizzate.
+
+ 4. Organizzazione del repository GitHub e avvio sviluppo
+È stata definita la struttura delle cartelle nel repository su GitHub per separare il codice sorgente dalla documentazione progettuale e dai dataset di prova (cartelle per i template delle attività, i dati del catalogo, la documentazione tecnica/legale, il codice sorgente e il file principale di presentazione).
+Durante l'incontro odierno il team ha inoltre avviato lo sviluppo pratico creando i primi file di codice JavaScript del sito di Cravo.
+
+ 5. Prossimi passi (Action Items)
+Entro la prossima riunione il team si impegna a:
+- Completare lo sviluppo del catalogo, della gestione carrello e del checkout.
+- Integrare corrieri, fatturazione elettronica e verifiche di conformità legale (GDPR e Direttiva Omnibus).
+- Eseguire i test su dispositivi mobili prima della pubblicazione online.
+
