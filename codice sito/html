@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CRAVO World Coffee: un viaggio tra le culture del caffè del mondo.">
+  <title>CRAVO | Il mondo in una tazza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="CRAVO, homepage">CRAVO<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#origini">Le origini</a>
+      <a href="#collezione">Collezione</a>
+      <a href="#storia">Il nostro mondo</a>
+    </nav>
+    <button class="cart-button" id="openCart">Carrello <span class="cart-count" id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">UN VIAGGIO ATTRAVERSO LE CULTURE DEL CAFFÈ</p>
+        <h1>Il mondo<br>in una <em>tazza.</em></h1>
+        <p class="hero-copy">Dalle montagne dell'Etiopia alle strade di Istanbul, scopri profumi, tradizioni e sapori che raccontano il mondo.</p>
+        <a class="button button-light" href="#origini">Inizia il viaggio</a>
+      </div>
+      <div class="hero-caption"><span>CRAVO WORLD COFFEE</span><span>01 — 12 PAESI, INFINITE STORIE</span></div>
+    </section>
+
+    <section class="manifesto section-wrap" id="storia">
+      <div>
+        <p class="eyebrow">LA NOSTRA FILOSOFIA</p>
+        <h2>Ogni origine<br>ha una <em>storia.</em></h2>
+      </div>
+      <div class="manifesto-copy">
+        <p>Il caffè non è uguale in ogni parte del mondo. Cambia il terreno, cambia il clima, cambiano i gesti e le tradizioni. CRAVO nasce per riunire queste differenze in un'unica collezione.</p>
+        <p>Selezioniamo caffè e specialità ispirati alle culture di diversi Paesi, per accompagnarti in un viaggio fatto di aromi, scoperte e momenti da assaporare.</p>
+      </div>
+    </section>
+
+    <section class="origins-section" id="origini">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">ESPLORA LE ORIGINI</p><h2>Un mondo di <em>caffè.</em></h2></div>
+          <p class="section-subtitle">Scegli una destinazione e lasciati guidare dai suoi sapori.</p>
+        </div>
+        <div class="country-grid">
+          <button class="country-card country-ethiopia" data-country="Etiopia"><span>AFRICA</span><strong>Etiopia</strong><small>Note floreali e agrumate</small></button>
+          <button class="country-card country-colombia" data-country="Colombia"><span>SUD AMERICA</span><strong>Colombia</strong><small>Dolcezza e grande equilibrio</small></button>
+          <button class="country-card country-italy" data-country="Italia"><span>EUROPA</span><strong>Italia</strong><small>La cultura dell'espresso</small></button>
+          <button class="country-card country-turkey" data-country="Turchia"><span>MEDIO ORIENTE</span><strong>Turchia</strong><small>Tradizione e intensità</small></button>
+          <button class="country-card country-yemen" data-country="Yemen"><span>MEDIO ORIENTE</span><strong>Yemen</strong><small>Una storia antica e preziosa</small></button>
+          <button class="country-card country-japan" data-country="Giappone"><span>ASIA</span><strong>Giappone</strong><small>Precisione e delicatezza</small></button>
+        </div>
+        <div class="all-countries"><button class="text-button" id="showAllCountries">Scopri tutti i Paesi della collezione <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="collection-section" id="collezione">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">LA COLLEZIONE CRAVO</p><h2>Il tuo prossimo<br><em>viaggio comincia qui.</em></h2></div>
+          <p class="section-subtitle">Caffè selezionati e specialità ispirate alle tradizioni di tutto il mondo.</p>
+        </div>
+        <div class="toolbar">
+          <label class="search-box"><span class="sr-only">Cerca un caffè o un Paese</span><input id="searchInput" type="search" placeholder="Cerca un caffè o un Paese..."></label>
+          <div class="filters">
+            <label class="sr-only" for="countryFilter">Paese</label>
+            <select id="countryFilter">
+              <option value="tutti">Tutti i Paesi</option>
+              <option>Brasile</option><option>Colombia</option><option>Etiopia</option><option>Giappone</option>
+              <option>Guatemala</option><option>India</option><option>Indonesia</option><option>Italia</option>
+              <option>Kenya</option><option>Turchia</option><option>Vietnam</option><option>Yemen</option>
+            </select>
+            <label class="sr-only" for="sortFilter">Ordina</label>
+            <select id="sortFilter"><option value="featured">In evidenza</option><option value="price-asc">Prezzo crescente</option><option value="price-desc">Prezzo decrescente</option><option value="name">Nome A-Z</option></select>
+          </div>
+        </div>
+        <div class="active-filter hidden" id="activeFilter"><span id="activeFilterText"></span><button id="clearFilter">Mostra tutti</button></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-message hidden" id="noProducts">Nessun prodotto trovato. Prova a modificare la ricerca.</p>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-inner">
+        <p class="eyebrow">UNA PASSIONE SENZA CONFINI</p>
+        <blockquote>“Il caffè racconta un luogo, una cultura, un modo di vivere.”</blockquote>
+        <span>CRAVO — IL MONDO IN UNA TAZZA</span>
+      </div>
+    </section>
+
+    <section class="values-section">
+      <div class="section-wrap">
+        <p class="eyebrow">IL MONDO CRAVO</p>
+        <h2>Scopri. Assapora.<br><em>Condividi.</em></h2>
+        <div class="values-grid">
+          <article><span>01</span><h3>Culture da scoprire</h3><p>Ogni Paese porta con sé usanze e modi diversi di vivere il caffè.</p></article>
+          <article><span>02</span><h3>Origini selezionate</h3><p>Una collezione che valorizza la provenienza e le caratteristiche di ogni prodotto.</p></article>
+          <article><span>03</span><h3>Un viaggio personale</h3><p>Trova il gusto che ti rappresenta e crea il tuo rituale quotidiano.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main"><a class="logo logo-footer" href="#home">CRAVO<span>.</span></a><p>Il mondo in una tazza.</p><a href="mailto:ciao@cravo.it">ciao@cravo.it</a></div>
+    <div class="footer-bottom"><span>© 2026 CRAVO. Progetto didattico.</span><a href="#home">Torna all'inizio ↑</a></div>
+  </footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrello" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">IL TUO ORDINE</p><h2>Carrello</h2></div><button class="icon-button" id="closeCart" aria-label="Chiudi carrello">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary">
+      <div><span>Subtotale</span><strong id="cartSubtotal">€ 0,00</strong></div>
+      <div><span>Spedizione</span><strong id="shippingCost">€ 4,90</strong></div>
+      <p class="shipping-note" id="shippingNote">Spedizione gratuita per ordini da € 50,00.</p>
+      <div class="total-row"><span>Totale</span><strong id="cartTotal">€ 4,90</strong></div>
+      <button class="button button-dark full-width" id="checkoutButton">Procedi all'ordine</button>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog"><button class="dialog-close" id="closeProductDialog" aria-label="Chiudi">×</button><div id="productDialogContent"></div></dialog>
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" id="closeCheckoutDialog" aria-label="Chiudi">×</button>
+    <div class="checkout-content"><p class="eyebrow">IL TUO VIAGGIO CONTINUA</p><h2>Completa il tuo <em>ordine.</em></h2>
+      <form id="checkoutForm" novalidate>
+        <div class="form-grid">
+          <label>Nome e cognome<input name="fullName" type="text" required minlength="3" autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label class="wide">Indirizzo<input name="address" type="text" required minlength="5" autocomplete="street-address"></label>
+          <label>Città<input name="city" type="text" required autocomplete="address-level2"></label>
+          <label>CAP<input name="postalCode" type="text" required pattern="[0-9]{5}" maxlength="5" inputmode="numeric" autocomplete="postal-code"></label>
+          <label class="wide">Metodo di pagamento<select name="payment" required><option value="">Seleziona un metodo</option><option>Carta di credito</option><option>PayPal</option><option>Contrassegno</option></select></label>
+        </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="button button-dark full-width" type="submit">Conferma l'ordine</button>
+        <p class="demo-note">Dimostrazione didattica: non verrà effettuato alcun pagamento reale.</p>
+      </form>
+    </div>
+  </dialog>
+  <dialog class="success-dialog" id="successDialog"><div class="success-content"><p class="eyebrow">GRAZIE PER AVER VIAGGIATO CON CRAVO</p><h2>Ordine <em>confermato!</em></h2><p id="successMessage"></p><button class="button button-dark" id="continueShopping">Continua il viaggio</button></div></dialog>
+</body>
+</html>
