@@ -1,64 +1,301 @@
 const products = [
- {id:1,name:"Yirgacheffe",country:"Etiopia",region:"Africa",style:"Caffè in grani",price:16.50,weight:"250 g",description:"Un caffè elegante e floreale, con note di gelsomino, bergamotto e agrumi.",origin:"Yirgacheffe, Etiopia",roast:"Chiara",image:"https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=80",tag:"Specialty"},
- {id:2,name:"Huila Supremo",country:"Colombia",region:"Sud America",style:"Caffè in grani",price:14.90,weight:"250 g",description:"Dolce e bilanciato, con sentori di caramello, frutta rossa e cioccolato.",origin:"Huila, Colombia",roast:"Media",image:"https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80",tag:"Bestseller"},
- {id:3,name:"Santos Cerrado",country:"Brasile",region:"Sud America",style:"Caffè in grani",price:12.90,weight:"250 g",description:"Morbido e rotondo, con note di nocciola, cacao e un finale delicato.",origin:"Cerrado, Brasile",roast:"Media",image:"https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80",tag:"Equilibrato"},
- {id:4,name:"Espresso Classico",country:"Italia",region:"Europa",style:"Miscela per espresso",price:11.90,weight:"250 g",description:"Una miscela ispirata alla tradizione italiana: crema ricca e gusto deciso.",origin:"Selezione CRAVO",roast:"Media-scura",image:"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80",tag:"Tradizione"},
- {id:5,name:"Moka Turca",country:"Turchia",region:"Medio Oriente",style:"Caffè macinato fine",price:10.90,weight:"200 g",description:"Macinatura finissima ispirata al caffè turco, intenso e avvolgente.",origin:"Tradizione turca",roast:"Scura",image:"https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=80",tag:"Tradizionale"},
- {id:6,name:"Haraaz Highlands",country:"Yemen",region:"Medio Oriente",style:"Caffè in grani",price:19.90,weight:"200 g",description:"Un caffè prezioso con note di frutta secca, spezie dolci e cacao.",origin:"Haraaz, Yemen",roast:"Media",image:"https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=900&q=80",tag:"Edizione speciale"},
- {id:7,name:"Kyoto Slow Drip",country:"Giappone",region:"Asia",style:"Caffè per filtro",price:17.50,weight:"200 g",description:"Una selezione delicata, pensata per un'estrazione lenta e pulita.",origin:"Selezione ispirata al Giappone",roast:"Chiara",image:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",tag:"Filtro"},
- {id:8,name:"Antigua Volcanic",country:"Guatemala",region:"Centro America",style:"Caffè in grani",price:15.90,weight:"250 g",description:"Corpo vellutato con note di cacao, mandorla e spezie delicate.",origin:"Antigua, Guatemala",roast:"Media",image:"https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80",tag:"Selezione"},
- {id:9,name:"Monsooned Malabar",country:"India",region:"Asia",style:"Caffè in grani",price:15.20,weight:"250 g",description:"Un profilo pieno e speziato, con acidità contenuta e note di legno dolce.",origin:"Malabar, India",roast:"Media-scura",image:"https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80",tag:"Corposo"},
- {id:10,name:"Sumatra Mandheling",country:"Indonesia",region:"Asia",style:"Caffè in grani",price:16.90,weight:"250 g",description:"Intenso e avvolgente, con sentori di cacao amaro, spezie e terra.",origin:"Sumatra, Indonesia",roast:"Scura",image:"https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",tag:"Intenso"},
- {id:11,name:"Cà Phê Việt",country:"Vietnam",region:"Asia",style:"Caffè macinato",price:12.50,weight:"250 g",description:"Una miscela ispirata al caffè vietnamita, ideale da gustare con latte.",origin:"Selezione ispirata al Vietnam",roast:"Scura",image:"https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=900&q=80",tag:"Deciso"},
- {id:12,name:"Kenya AA",country:"Kenya",region:"Africa",style:"Caffè in grani",price:18.50,weight:"250 g",description:"Vivace e succoso, con note di ribes nero, agrumi e un finale brillante.",origin:"Altopiani del Kenya",roast:"Chiara",image:"https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80",tag:"Premium"}
+  { id: 1, name: "Yirgacheffe", country: "Etiopia", region: "Africa", style: "Caffè in grani", price: 16.50, weight: "250 g", description: "Un caffè elegante e floreale, con note di gelsomino, bergamotto e agrumi.", origin: "Yirgacheffe, Etiopia", roast: "Chiara", image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=80", tag: "Specialty" },
+  { id: 2, name: "Huila Supremo", country: "Colombia", region: "Sud America", style: "Caffè in grani", price: 14.90, weight: "250 g", description: "Dolce e bilanciato, con sentori di caramello, frutta rossa e cioccolato.", origin: "Huila, Colombia", roast: "Media", image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80", tag: "Bestseller" },
+  { id: 3, name: "Santos Cerrado", country: "Brasile", region: "Sud America", style: "Caffè in grani", price: 12.90, weight: "250 g", description: "Morbido e rotondo, con note di nocciola, cacao e un finale delicato.", origin: "Cerrado, Brasile", roast: "Media", image: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80", tag: "Equilibrato" },
+  { id: 4, name: "Espresso Classico", country: "Italia", region: "Europa", style: "Miscela per espresso", price: 11.90, weight: "250 g", description: "Una miscela ispirata alla tradizione italiana: crema ricca e gusto deciso.", origin: "Selezione CRAVO", roast: "Media-scura", image: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80", tag: "Tradizione" },
+  { id: 5, name: "Moka Turca", country: "Turchia", region: "Medio Oriente", style: "Caffè macinato fine", price: 10.90, weight: "200 g", description: "Macinatura finissima ispirata al caffè turco, intenso e avvolgente.", origin: "Tradizione turca", roast: "Scura", image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=80", tag: "Tradizionale" },
+  { id: 6, name: "Haraaz Highlands", country: "Yemen", region: "Medio Oriente", style: "Caffè in grani", price: 19.90, weight: "200 g", description: "Un caffè prezioso con note di frutta secca, spezie dolci e cacao.", origin: "Haraaz, Yemen", roast: "Media", image: "https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=900&q=80", tag: "Edizione speciale" },
+  { id: 7, name: "Kyoto Slow Drip", country: "Giappone", region: "Asia", style: "Caffè per filtro", price: 17.50, weight: "200 g", description: "Una selezione delicata, pensata per un'estrazione lenta e pulita.", origin: "Selezione ispirata al Giappone", roast: "Chiara", image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80", tag: "Filtro" },
+  { id: 8, name: "Antigua Volcanic", country: "Guatemala", region: "Centro America", style: "Caffè in grani", price: 15.90, weight: "250 g", description: "Corpo vellutato con note di cacao, mandorla e spezie delicate.", origin: "Antigua, Guatemala", roast: "Media", image: "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80", tag: "Selezione" },
+  { id: 9, name: "Monsooned Malabar", country: "India", region: "Asia", style: "Caffè in grani", price: 15.20, weight: "250 g", description: "Un profilo pieno e speziato, con acidità contenuta e note di legno dolce.", origin: "Malabar, India", roast: "Media-scura", image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80", tag: "Corposo" },
+  { id: 10, name: "Sumatra Mandheling", country: "Indonesia", region: "Asia", style: "Caffè in grani", price: 16.90, weight: "250 g", description: "Intenso e avvolgente, con sentori di cacao amaro, spezie e terra.", origin: "Sumatra, Indonesia", roast: "Scura", image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80", tag: "Intenso" },
+  { id: 11, name: "Cà Phê Việt", country: "Vietnam", region: "Asia", style: "Caffè macinato", price: 12.50, weight: "250 g", description: "Una miscela ispirata al caffè vietnamita, ideale da gustare con latte.", origin: "Selezione ispirata al Vietnam", roast: "Scura", image: "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=900&q=80", tag: "Deciso" },
+  { id: 12, name: "Kenya AA", country: "Kenya", region: "Africa", style: "Caffè in grani", price: 18.50, weight: "250 g", description: "Vivace e succoso, con note di ribes nero, agrumi e un finale brillante.", origin: "Altopiani del Kenya", roast: "Chiara", image: "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80", tag: "Premium" }
 ];
-const euro=v=>new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR"}).format(v);
-const grid=document.getElementById("productGrid"),search=document.getElementById("searchInput"),countryFilter=document.getElementById("countryFilter"),sort=document.getElementById("sortFilter");
-const drawer=document.getElementById("cartDrawer"),overlay=document.getElementById("overlay"),productDialog=document.getElementById("productDialog"),checkoutDialog=document.getElementById("checkoutDialog"),successDialog=document.getElementById("successDialog");
-let cart=loadCart();
-function loadCart(){try{const data=JSON.parse(localStorage.getItem("cravo-world-cart"));return Array.isArray(data)?data.filter(x=>products.some(p=>p.id===x.id)&&Number.isInteger(x.quantity)&&x.quantity>0):[]}catch{return[]}}
-function saveCart(){localStorage.setItem("cravo-world-cart",JSON.stringify(cart))}
-function productById(id){return products.find(p=>p.id===Number(id))}
-function renderProducts(){
- let list=[...products],q=search.value.trim().toLowerCase(),country=countryFilter.value;
- if(q)list=list.filter(p=>[p.name,p.country,p.region,p.style,p.description].join(" ").toLowerCase().includes(q));
- if(country!=="tutti")list=list.filter(p=>p.country===country);
- if(sort.value==="price-asc")list.sort((a,b)=>a.price-b.price);
- if(sort.value==="price-desc")list.sort((a,b)=>b.price-a.price);
- if(sort.value==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"it"));
- grid.innerHTML=list.map(p=>`<article class="product-card"><div class="product-image-wrap"><img class="product-image" src="${p.image}" alt="${p.name} - ${p.country}" loading="lazy" data-detail="${p.id}"><span class="product-tag">${p.tag}</span></div><div class="product-info"><p class="product-category">${p.country} · ${p.style}</p><h3>${p.name}</h3><p class="product-description">${p.description}</p><div class="product-bottom"><span class="product-price">${euro(p.price)}</span><button class="add-button" data-add="${p.id}">Aggiungi</button></div></div></article>`).join("");
- document.getElementById("noProducts").classList.toggle("hidden",list.length>0);
- const active=country!=="tutti";document.getElementById("activeFilter").classList.toggle("hidden",!active);
- document.getElementById("activeFilterText").textContent=active?`Paese selezionato: ${country}`:"";
+
+const euro = v => new Intl.NumberFormat("it-IT", { style: "currency", currency: "EUR" }).format(v);
+const grid = document.getElementById("productGrid");
+const search = document.getElementById("searchInput");
+const countryFilter = document.getElementById("countryFilter");
+const sort = document.getElementById("sortFilter");
+const drawer = document.getElementById("cartDrawer");
+const overlay = document.getElementById("overlay");
+const productDialog = document.getElementById("productDialog");
+const checkoutDialog = document.getElementById("checkoutDialog");
+const successDialog = document.getElementById("successDialog");
+
+let cart = loadCart();
+
+function loadCart() {
+  try {
+    const data = JSON.parse(localStorage.getItem("cravo-world-cart"));
+    return Array.isArray(data)
+      ? data.filter(x => products.some(p => p.id === x.id) && Number.isInteger(x.quantity) && x.quantity > 0)
+      : [];
+  } catch {
+    return [];
+  }
 }
-function addToCart(id,qty=1){const item=cart.find(x=>x.id===Number(id));if(item)item.quantity+=qty;else cart.push({id:Number(id),quantity:qty});saveCart();renderCart()}
-function changeQty(id,delta){const item=cart.find(x=>x.id===Number(id));if(!item)return;item.quantity+=delta;if(item.quantity<=0)cart=cart.filter(x=>x.id!==Number(id));saveCart();renderCart()}
-function removeItem(id){cart=cart.filter(x=>x.id!==Number(id));saveCart();renderCart()}
-function totals(){const subtotal=cart.reduce((s,x)=>s+productById(x.id).price*x.quantity,0),shipping=subtotal===0||subtotal>=50?0:4.90;return{subtotal,shipping,total:subtotal+shipping}}
-function renderCart(){
- document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.quantity,0);
- document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>{const p=productById(x.id);return`<article class="cart-item"><img src="${p.image}" alt="${p.name}"><div><h3>${p.name}</h3><small>${p.country} · ${p.weight}</small><div class="quantity-controls"><button data-qty="${p.id}" data-delta="-1">−</button><span>${x.quantity}</span><button data-qty="${p.id}" data-delta="1">+</button><button class="remove-button" data-remove="${p.id}">Rimuovi</button></div></div><span class="cart-item-price">${euro(p.price*x.quantity)}</span></article>`}).join(""):'<p class="cart-empty">Il carrello è vuoto. Scegli una destinazione e trova il tuo caffè.</p>';
- const t=totals();document.getElementById("cartSubtotal").textContent=euro(t.subtotal);document.getElementById("shippingCost").textContent=t.shipping?euro(t.shipping):"Gratis";document.getElementById("cartTotal").textContent=euro(t.total);document.getElementById("shippingNote").textContent=t.subtotal>=50?"Hai ottenuto la spedizione gratuita!":"Spedizione gratuita per ordini da € 50,00.";document.getElementById("checkoutButton").disabled=!cart.length;
+
+function saveCart() {
+  localStorage.setItem("cravo-world-cart", JSON.stringify(cart));
 }
-function openCart(){drawer.classList.add("open");drawer.setAttribute("aria-hidden","false");overlay.classList.remove("hidden");document.body.style.overflow="hidden"}
-function closeCart(){drawer.classList.remove("open");drawer.setAttribute("aria-hidden","true");overlay.classList.add("hidden");document.body.style.overflow=""}
-function showProduct(id){
- const p=productById(id);
- document.getElementById("productDialogContent").innerHTML=`<div class="product-detail"><img src="${p.image}" alt="${p.name}"><div class="product-detail-info"><p class="eyebrow">${p.country.toUpperCase()} · ${p.region.toUpperCase()}</p><h2>${p.name}</h2><p>${p.description}</p><p><strong>Origine:</strong> ${p.origin}<br><strong>Tipo:</strong> ${p.style}<br><strong>Tostatura:</strong> ${p.roast}<br><strong>Confezione:</strong> ${p.weight}</p><p class="detail-price">${euro(p.price)}</p><label>Formato<select id="productSize"><option value="1">250 g</option><option value="2">500 g (2 confezioni)</option></select></label><button class="button button-dark full-width" id="detailAdd" data-id="${p.id}">Aggiungi al carrello</button></div></div>`;
- productDialog.showModal();
+
+function productById(id) {
+  return products.find(p => p.id === Number(id));
 }
-grid.addEventListener("click",e=>{const add=e.target.closest("[data-add]"),detail=e.target.closest("[data-detail]");if(add){addToCart(add.dataset.add);add.textContent="Aggiunto";setTimeout(()=>add.textContent="Aggiungi",800)}else if(detail)showProduct(detail.dataset.detail)});
-document.getElementById("productDialogContent").addEventListener("click",e=>{const b=e.target.closest("#detailAdd");if(!b)return;addToCart(b.dataset.id,Number(document.getElementById("productSize").value));productDialog.close();openCart()});
-document.getElementById("cartItems").addEventListener("click",e=>{const q=e.target.closest("[data-qty]"),r=e.target.closest("[data-remove]");if(q)changeQty(q.dataset.qty,Number(q.dataset.delta));if(r)removeItem(r.dataset.remove)});
-search.addEventListener("input",renderProducts);countryFilter.addEventListener("change",renderProducts);sort.addEventListener("change",renderProducts);
-document.querySelectorAll(".country-card").forEach(card=>card.addEventListener("click",()=>{countryFilter.value=card.dataset.country;renderProducts();document.getElementById("collezione").scrollIntoView({behavior:"smooth"})}));
-document.getElementById("showAllCountries").addEventListener("click",()=>{countryFilter.value="tutti";renderProducts();document.getElementById("collezione").scrollIntoView({behavior:"smooth"})});
-document.getElementById("clearFilter").addEventListener("click",()=>{countryFilter.value="tutti";search.value="";renderProducts()});
-document.getElementById("openCart").addEventListener("click",openCart);document.getElementById("closeCart").addEventListener("click",closeCart);overlay.addEventListener("click",closeCart);
-document.getElementById("closeProductDialog").addEventListener("click",()=>productDialog.close());document.getElementById("closeCheckoutDialog").addEventListener("click",()=>checkoutDialog.close());
-document.getElementById("checkoutButton").addEventListener("click",()=>{if(!cart.length)return;closeCart();checkoutDialog.showModal()});
-document.getElementById("checkoutForm").addEventListener("submit",e=>{e.preventDefault();const form=e.currentTarget,error=document.getElementById("formError");if(!form.checkValidity()){error.textContent="Controlla i campi: inserisci tutti i dati correttamente (il CAP deve avere 5 cifre).";form.reportValidity();return}error.textContent="";const name=new FormData(form).get("fullName").trim(),number=`CR-${Date.now().toString().slice(-6)}`;checkoutDialog.close();cart=[];saveCart();renderCart();form.reset();document.getElementById("successMessage").textContent=`Grazie ${name}! Il tuo ordine ${number} è stato registrato. Questa è una conferma dimostrativa: non è stato effettuato alcun pagamento.`;successDialog.showModal()});
-document.getElementById("continueShopping").addEventListener("click",()=>successDialog.close());
-document.getElementById("menuToggle").addEventListener("click",()=>{const nav=document.getElementById("mainNav"),open=nav.classList.toggle("show");document.getElementById("menuToggle").setAttribute("aria-expanded",String(open))});
-document.querySelectorAll("#mainNav a").forEach(a=>a.addEventListener("click",()=>{document.getElementById("mainNav").classList.remove("show");document.getElementById("menuToggle").setAttribute("aria-expanded","false")}));
-renderProducts();renderCart();
+
+function renderProducts() {
+  let list = [...products];
+  const q = search.value.trim().toLowerCase();
+  const country = countryFilter.value;
+
+  if (q) {
+    list = list.filter(p => [p.name, p.country, p.region, p.style, p.description].join(" ").toLowerCase().includes(q));
+  }
+  if (country !== "tutti") {
+    list = list.filter(p => p.country === country);
+  }
+  if (sort.value === "price-asc") list.sort((a, b) => a.price - b.price);
+  if (sort.value === "price-desc") list.sort((a, b) => b.price - a.price);
+  if (sort.value === "name") list.sort((a, b) => a.name.localeCompare(b.name, "it"));
+
+  grid.innerHTML = list.map(p => `
+    <article class="product-card">
+      <div class="product-image-wrap">
+        <img class="product-image" src="${p.image}" alt="${p.name} - ${p.country}" loading="lazy" data-detail="${p.id}">
+        <span class="product-tag">${p.tag}</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">${p.country} · ${p.style}</p>
+        <h3>${p.name}</h3>
+        <p class="product-description">${p.description}</p>
+        <div class="product-bottom">
+          <span class="product-price">${euro(p.price)}</span>
+          <button class="add-button" data-add="${p.id}">Aggiungi</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  document.getElementById("noProducts").classList.toggle("hidden", list.length > 0);
+  const active = country !== "tutti";
+  document.getElementById("activeFilter").classList.toggle("hidden", !active);
+  document.getElementById("activeFilterText").textContent = active ? `Paese selezionato: ${country}` : "";
+}
+
+function addToCart(id, qty = 1) {
+  const item = cart.find(x => x.id === Number(id));
+  if (item) item.quantity += qty;
+  else cart.push({ id: Number(id), quantity: qty });
+  saveCart();
+  renderCart();
+}
+
+function changeQty(id, delta) {
+  const item = cart.find(x => x.id === Number(id));
+  if (!item) return;
+  item.quantity += delta;
+  if (item.quantity <= 0) cart = cart.filter(x => x.id !== Number(id));
+  saveCart();
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(x => x.id !== Number(id));
+  saveCart();
+  renderCart();
+}
+
+function totals() {
+  const subtotal = cart.reduce((s, x) => s + productById(x.id).price * x.quantity, 0);
+  const shipping = subtotal === 0 || subtotal >= 50 ? 0 : 4.90;
+  return { subtotal, shipping, total: subtotal + shipping };
+}
+
+function renderCart() {
+  document.getElementById("cartCount").textContent = cart.reduce((s, x) => s + x.quantity, 0);
+  document.getElementById("cartItems").innerHTML = cart.length
+    ? cart.map(x => {
+        const p = productById(x.id);
+        return `
+          <article class="cart-item">
+            <img src="${p.image}" alt="${p.name}">
+            <div>
+              <h3>${p.name}</h3>
+              <small>${p.country} · ${p.weight}</small>
+              <div class="quantity-controls">
+                <button data-qty="${p.id}" data-delta="-1">−</button>
+                <span>${x.quantity}</span>
+                <button data-qty="${p.id}" data-delta="1">+</button>
+                <button class="remove-button" data-remove="${p.id}">Rimuovi</button>
+              </div>
+            </div>
+            <span class="cart-item-price">${euro(p.price * x.quantity)}</span>
+          </article>
+        `;
+      }).join("")
+    : '<p class="cart-empty">Il carrello è vuoto. Scegli una destinazione e trova il tuo caffè.</p>';
+
+  const t = totals();
+  document.getElementById("cartSubtotal").textContent = euro(t.subtotal);
+  document.getElementById("shippingCost").textContent = t.shipping ? euro(t.shipping) : "Gratis";
+  document.getElementById("cartTotal").textContent = euro(t.total);
+  document.getElementById("shippingNote").textContent = t.subtotal >= 50
+    ? "Hai ottenuto la spedizione gratuita!"
+    : "Spedizione gratuita per ordini da € 50,00.";
+  document.getElementById("checkoutButton").disabled = !cart.length;
+}
+
+function openCart() {
+  drawer.classList.add("open");
+  drawer.setAttribute("aria-hidden", "false");
+  overlay.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+}
+
+function closeCart() {
+  drawer.classList.remove("open");
+  drawer.setAttribute("aria-hidden", "true");
+  overlay.classList.add("hidden");
+  document.body.style.overflow = "";
+}
+
+function showProduct(id) {
+  const p = productById(id);
+  const doubleWeight = `${parseInt(p.weight, 10) * 2} g`;
+  document.getElementById("productDialogContent").innerHTML = `
+    <div class="product-detail">
+      <img src="${p.image}" alt="${p.name}">
+      <div class="product-detail-info">
+        <p class="eyebrow">${p.country.toUpperCase()} · ${p.region.toUpperCase()}</p>
+        <h2>${p.name}</h2>
+        <p>${p.description}</p>
+        <p>
+          <strong>Origine:</strong> ${p.origin}<br>
+          <strong>Tipo:</strong> ${p.style}<br>
+          <strong>Tostatura:</strong> ${p.roast}<br>
+          <strong>Confezione:</strong> ${p.weight}
+        </p>
+        <p class="detail-price">${euro(p.price)}</p>
+        <label>Formato
+          <select id="productSize">
+            <option value="1">${p.weight}</option>
+            <option value="2">${doubleWeight} (2 confezioni)</option>
+          </select>
+        </label>
+        <button class="button button-dark full-width" id="detailAdd" data-id="${p.id}">Aggiungi al carrello</button>
+      </div>
+    </div>
+  `;
+  productDialog.showModal();
+}
+
+grid.addEventListener("click", e => {
+  const add = e.target.closest("[data-add]");
+  const detail = e.target.closest("[data-detail]");
+  if (add) {
+    addToCart(add.dataset.add);
+    add.textContent = "Aggiunto";
+    setTimeout(() => (add.textContent = "Aggiungi"), 800);
+  } else if (detail) {
+    showProduct(detail.dataset.detail);
+  }
+});
+
+document.getElementById("productDialogContent").addEventListener("click", e => {
+  const b = e.target.closest("#detailAdd");
+  if (!b) return;
+  addToCart(b.dataset.id, Number(document.getElementById("productSize").value));
+  productDialog.close();
+  openCart();
+});
+
+document.getElementById("cartItems").addEventListener("click", e => {
+  const q = e.target.closest("[data-qty]");
+  const r = e.target.closest("[data-remove]");
+  if (q) changeQty(q.dataset.qty, Number(q.dataset.delta));
+  if (r) removeItem(r.dataset.remove);
+});
+
+search.addEventListener("input", renderProducts);
+countryFilter.addEventListener("change", renderProducts);
+sort.addEventListener("change", renderProducts);
+
+document.querySelectorAll(".country-card").forEach(card =>
+  card.addEventListener("click", () => {
+    countryFilter.value = card.dataset.country;
+    renderProducts();
+    document.getElementById("collezione").scrollIntoView({ behavior: "smooth" });
+  })
+);
+
+document.getElementById("showAllCountries").addEventListener("click", () => {
+  countryFilter.value = "tutti";
+  renderProducts();
+  document.getElementById("collezione").scrollIntoView({ behavior: "smooth" });
+});
+
+document.getElementById("clearFilter").addEventListener("click", () => {
+  countryFilter.value = "tutti";
+  search.value = "";
+  renderProducts();
+});
+
+document.getElementById("openCart").addEventListener("click", openCart);
+document.getElementById("closeCart").addEventListener("click", closeCart);
+overlay.addEventListener("click", closeCart);
+
+document.getElementById("closeProductDialog").addEventListener("click", () => productDialog.close());
+document.getElementById("closeCheckoutDialog").addEventListener("click", () => checkoutDialog.close());
+
+[productDialog, checkoutDialog, successDialog].forEach(dialog => {
+  dialog.addEventListener("click", e => {
+    if (e.target === dialog) dialog.close();
+  });
+});
+
+document.getElementById("checkoutButton").addEventListener("click", () => {
+  if (!cart.length) return;
+  closeCart();
+  checkoutDialog.showModal();
+});
+
+document.getElementById("checkoutForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const error = document.getElementById("formError");
+  if (!form.checkValidity()) {
+    error.textContent = "Controlla i campi: inserisci tutti i dati correttamente (il CAP deve avere 5 cifre).";
+    form.reportValidity();
+    return;
+  }
+  error.textContent = "";
+  const name = new FormData(form).get("fullName").trim();
+  const number = `CR-${Date.now().toString().slice(-6)}`;
+  checkoutDialog.close();
+  cart = [];
+  saveCart();
+  renderCart();
+  form.reset();
+  document.getElementById("successMessage").textContent = `Grazie ${name}! Il tuo ordine ${number} è stato registrato. Questa è una conferma dimostrativa: non è stato effettuato alcun pagamento.`;
+  successDialog.showModal();
+});
+
+document.getElementById("continueShopping").addEventListener("click", () => successDialog.close());
+
+document.getElementById("menuToggle").addEventListener("click", () => {
+  const nav = document.getElementById("mainNav");
+  const open = nav.classList.toggle("show");
+  document.getElementById("menuToggle").setAttribute("aria-expanded", String(open));
+});
+
+document.querySelectorAll("#mainNav a").forEach(a =>
+  a.addEventListener("click", () => {
+    document.getElementById("mainNav").classList.remove("show");
+    document.getElementById("menuToggle").setAttribute("aria-expanded", "false");
+  })
+);
+
+renderProducts();
+renderCart();
