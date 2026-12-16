@@ -118,12 +118,20 @@ a { color: inherit; text-decoration: none; }
 .country-card span { font-size: 8px; letter-spacing: 1.7px; color: #e4c4a4; }
 .country-card strong { font: 500 29px var(--serif); margin: 7px 0; }
 .country-card small { font-size: 10px; color: #eee2d8; }
-.country-ethiopia { background-image: url("https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=800&q=80"); }
-.country-colombia { background-image: url("https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80"); }
-.country-italy { background-image: url("https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80"); }
-.country-turkey { background-image: url("https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80"); }
-.country-yemen { background-image: url("https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80"); }
-.country-japan { background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"); }
+.country-ethiopia { background-color: var(--coffee); background-image: url("https://cdn.atrsafari.com/cdn/05explore/locations-and-lodges/africa/ethiopia/lalibela/lalibela-hudad/0/stills/02location/01JLHU-IM0206-lalibela-hudad.jpg"); }
+.country-colombia { background-color: var(--coffee); background-image: url("https://www.tuttaltromondo.com/sites/default/files/field/foto_ispirazioni/Colombia%20-%20Valle%20Cocora2%20-%20Tuttaltromondo%201MB.jpg"); }
+.country-italy { background-color: var(--coffee); background-image: url("https://cdn-imgix.headout.com/media/images/59d4ef22d864fbdb71574fe03f538195-7148-Rome-EntrytoColosseum-PalatineHill-RomanForum-17.jpg"); }
+.country-turkey { background-color: var(--coffee); background-image: url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/30/9e/7d/caption.jpg?h=900&s=1&w=900"); }
+.country-yemen { background-color: var(--coffee); background-image: url("https://static.republika.co.id/uploads/images/inpicture_slide/kota-tua_210809212735-208.jpg"); }
+.country-japan { background-color: var(--coffee); background-image: url("https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/05/a0005742/img/en/a0005742_parts_68bfb4649a34b.png?20251016165900=&q=80"); }
+
+.country-brazil { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=900&q=85"); }
+.country-guatemala { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=900&q=85"); }
+.country-india { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=900&q=85"); }
+.country-indonesia { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"); }
+.country-vietnam { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=85"); }
+.country-kenya { background-color: var(--coffee); background-image: url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85"); }
+
 .all-countries { text-align: center; margin-top: 28px; }
 .text-button { border: 0; background: none; color: var(--coffee); font-size: 11px; cursor: pointer; border-bottom: 1px solid var(--caramel); padding: 8px 0; }
 .text-button span { margin-left: 8px; }
@@ -276,3 +284,17 @@ footer { padding: 52px 7% 22px; background: #211610; color: var(--cream); }
   .form-grid { grid-template-columns: 1fr; }
   .form-grid .wide { grid-column: auto; }
 }
+
+.extra-section { padding: 90px 0; }
+#abbonamenti { background: var(--cream); }
+.extra-intro { color: var(--muted); font-size: 13px; }
+.extra-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; margin-top: 35px; }
+.extra-card { border-top: 1px solid var(--caramel); padding-top: 16px; }
+.extra-card h3 { margin: 0 0 4px; font: 500 22px var(--serif); }
+.extra-card small, .extra-card p { color: var(--muted); font-size: 11px; }
+
+/* Racconto del singolo caffè nella scheda prodotto */
+.coffee-story { margin: 18px 0; padding: 17px 18px; background: var(--cream); border-left: 3px solid var(--caramel); }
+.coffee-story .eyebrow { margin: 0 0 8px; color: var(--coffee); font-size: 9px; letter-spacing: 1.4px; font-weight: 700; }
+.coffee-story p:last-child { margin: 0; line-height: 1.85; }
+@media (max-width: 700px) { .product-detail { grid-template-columns: 1fr; } .product-detail img { min-height: 230px; max-height: 300px; } .product-detail-info { padding: 28px 22px; } }
