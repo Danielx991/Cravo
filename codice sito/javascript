@@ -1,17 +1,44 @@
 const products = [
-  { id: 1, name: "Yirgacheffe", country: "Etiopia", region: "Africa", style: "Caffè in grani", price: 16.50, weight: "250 g", description: "Un caffè elegante e floreale, con note di gelsomino, bergamotto e agrumi.", origin: "Yirgacheffe, Etiopia", roast: "Chiara", image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=80", tag: "Specialty" },
-  { id: 2, name: "Huila Supremo", country: "Colombia", region: "Sud America", style: "Caffè in grani", price: 14.90, weight: "250 g", description: "Dolce e bilanciato, con sentori di caramello, frutta rossa e cioccolato.", origin: "Huila, Colombia", roast: "Media", image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80", tag: "Bestseller" },
-  { id: 3, name: "Santos Cerrado", country: "Brasile", region: "Sud America", style: "Caffè in grani", price: 12.90, weight: "250 g", description: "Morbido e rotondo, con note di nocciola, cacao e un finale delicato.", origin: "Cerrado, Brasile", roast: "Media", image: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80", tag: "Equilibrato" },
-  { id: 4, name: "Espresso Classico", country: "Italia", region: "Europa", style: "Miscela per espresso", price: 11.90, weight: "250 g", description: "Una miscela ispirata alla tradizione italiana: crema ricca e gusto deciso.", origin: "Selezione CRAVO", roast: "Media-scura", image: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80", tag: "Tradizione" },
-  { id: 5, name: "Moka Turca", country: "Turchia", region: "Medio Oriente", style: "Caffè macinato fine", price: 10.90, weight: "200 g", description: "Macinatura finissima ispirata al caffè turco, intenso e avvolgente.", origin: "Tradizione turca", roast: "Scura", image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=80", tag: "Tradizionale" },
-  { id: 6, name: "Haraaz Highlands", country: "Yemen", region: "Medio Oriente", style: "Caffè in grani", price: 19.90, weight: "200 g", description: "Un caffè prezioso con note di frutta secca, spezie dolci e cacao.", origin: "Haraaz, Yemen", roast: "Media", image: "https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=900&q=80", tag: "Edizione speciale" },
-  { id: 7, name: "Kyoto Slow Drip", country: "Giappone", region: "Asia", style: "Caffè per filtro", price: 17.50, weight: "200 g", description: "Una selezione delicata, pensata per un'estrazione lenta e pulita.", origin: "Selezione ispirata al Giappone", roast: "Chiara", image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80", tag: "Filtro" },
-  { id: 8, name: "Antigua Volcanic", country: "Guatemala", region: "Centro America", style: "Caffè in grani", price: 15.90, weight: "250 g", description: "Corpo vellutato con note di cacao, mandorla e spezie delicate.", origin: "Antigua, Guatemala", roast: "Media", image: "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80", tag: "Selezione" },
-  { id: 9, name: "Monsooned Malabar", country: "India", region: "Asia", style: "Caffè in grani", price: 15.20, weight: "250 g", description: "Un profilo pieno e speziato, con acidità contenuta e note di legno dolce.", origin: "Malabar, India", roast: "Media-scura", image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80", tag: "Corposo" },
-  { id: 10, name: "Sumatra Mandheling", country: "Indonesia", region: "Asia", style: "Caffè in grani", price: 16.90, weight: "250 g", description: "Intenso e avvolgente, con sentori di cacao amaro, spezie e terra.", origin: "Sumatra, Indonesia", roast: "Scura", image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80", tag: "Intenso" },
-  { id: 11, name: "Cà Phê Việt", country: "Vietnam", region: "Asia", style: "Caffè macinato", price: 12.50, weight: "250 g", description: "Una miscela ispirata al caffè vietnamita, ideale da gustare con latte.", origin: "Selezione ispirata al Vietnam", roast: "Scura", image: "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=900&q=80", tag: "Deciso" },
-  { id: 12, name: "Kenya AA", country: "Kenya", region: "Africa", style: "Caffè in grani", price: 18.50, weight: "250 g", description: "Vivace e succoso, con note di ribes nero, agrumi e un finale brillante.", origin: "Altopiani del Kenya", roast: "Chiara", image: "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80", tag: "Premium" }
+  { id: 1, name: "Yirgacheffe", country: "Etiopia", region: "Africa", style: "Caffè in grani", price: 16.50, weight: "250 g", description: "Un caffè elegante e floreale, con note di gelsomino, bergamotto e agrumi.", origin: "Yirgacheffe, Etiopia", roast: "Chiara", image: "https://cdn.atrsafari.com/cdn/05explore/locations-and-lodges/africa/ethiopia/lalibela/lalibela-hudad/0/stills/02location/01JLHU-IM0206-lalibela-hudad.jpg", tag: "Specialty" },
+  { id: 2, name: "Huila Supremo", country: "Colombia", region: "Sud America", style: "Caffè in grani", price: 14.90, weight: "250 g", description: "Dolce e bilanciato, con sentori di caramello, frutta rossa e cioccolato.", origin: "Huila, Colombia", roast: "Media", image: "https://www.tuttaltromondo.com/sites/default/files/field/foto_ispirazioni/Colombia%20-%20Valle%20Cocora2%20-%20Tuttaltromondo%201MB.jpg", tag: "Bestseller" },
+  { id: 3, name: "Santos Cerrado", country: "Brasile", region: "Sud America", style: "Caffè in grani", price: 12.90, weight: "250 g", description: "Morbido e rotondo, con note di nocciola, cacao e un finale delicato.", origin: "Cerrado, Brasile", roast: "Media", image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=900&q=85", tag: "Equilibrato" },
+  { id: 4, name: "Espresso Classico", country: "Italia", region: "Europa", style: "Miscela per espresso", price: 11.90, weight: "250 g", description: "Una miscela ispirata alla tradizione italiana: crema ricca e gusto deciso.", origin: "Selezione CRAVO", roast: "Media-scura", image: "https://cdn-imgix.headout.com/media/images/59d4ef22d864fbdb71574fe03f538195-7148-Rome-EntrytoColosseum-PalatineHill-RomanForum-17.jpg", tag: "Tradizione" },
+  { id: 5, name: "Moka Turca", country: "Turchia", region: "Medio Oriente", style: "Caffè macinato fine", price: 10.90, weight: "200 g", description: "Macinatura finissima ispirata al caffè turco, intenso e avvolgente.", origin: "Tradizione turca", roast: "Scura", image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/30/9e/7d/caption.jpg?h=900&s=1&w=900", tag: "Tradizionale" },
+  { id: 6, name: "Haraaz Highlands", country: "Yemen", region: "Medio Oriente", style: "Caffè in grani", price: 19.90, weight: "200 g", description: "Un caffè prezioso con note di frutta secca, spezie dolci e cacao.", origin: "Haraaz, Yemen", roast: "Media", image: "https://static.republika.co.id/uploads/images/inpicture_slide/kota-tua_210809212735-208.jpg", tag: "Edizione speciale" },
+  { id: 7, name: "Kyoto Slow Drip", country: "Giappone", region: "Asia", style: "Caffè per filtro", price: 17.50, weight: "200 g", description: "Una selezione delicata, pensata per un'estrazione lenta e pulita.", origin: "Selezione ispirata al Giappone", roast: "Chiara", image: "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/05/a0005742/img/en/a0005742_parts_68bfb4649a34b.png?20251016165900=&q=80", tag: "Filtro" },
+  { id: 8, name: "Antigua Volcanic", country: "Guatemala", region: "Centro America", style: "Caffè in grani", price: 15.90, weight: "250 g", description: "Corpo vellutato con note di cacao, mandorla e spezie delicate.", origin: "Antigua, Guatemala", roast: "Media", image: "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=900&q=85", tag: "Selezione" },
+  { id: 9, name: "Monsooned Malabar", country: "India", region: "Asia", style: "Caffè in grani", price: 15.20, weight: "250 g", description: "Un profilo pieno e speziato, con acidità contenuta e note di legno dolce.", origin: "Malabar, India", roast: "Media-scura", image: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=900&q=85", tag: "Corposo" },
+  { id: 10, name: "Sumatra Mandheling", country: "Indonesia", region: "Asia", style: "Caffè in grani", price: 16.90, weight: "250 g", description: "Intenso e avvolgente, con sentori di cacao amaro, spezie e terra.", origin: "Sumatra, Indonesia", roast: "Scura", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85", tag: "Intenso" },
+  { id: 11, name: "Cà Phê Việt", country: "Vietnam", region: "Asia", style: "Caffè macinato", price: 12.50, weight: "250 g", description: "Una miscela ispirata al caffè vietnamita, ideale da gustare con latte.", origin: "Selezione ispirata al Vietnam", roast: "Scura", image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=85", tag: "Deciso" },
+  { id: 12, name: "Kenya AA", country: "Kenya", region: "Africa", style: "Caffè in grani", price: 18.50, weight: "250 g", description: "Vivace e succoso, con note di ribes nero, agrumi e un finale brillante.", origin: "Altopiani del Kenya", roast: "Chiara", image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85", tag: "Premium" }
 ];
+
+// Racconti dedicati a ciascun caffè: parlano del prodotto e della sua origine, non del Paese in generale.
+const coffeeStories = {
+  1: "Yirgacheffe è una delle origini più riconoscibili dell’Etiopia. I piccoli produttori della zona raccolgono spesso le ciliegie a mano; la lavorazione lavata, diffusa nell’area, mette in risalto un profilo luminoso e floreale. In tazza può ricordare gelsomino, bergamotto e agrumi: un caffè delicato, nato per essere assaporato lentamente.",
+  2: "Huila Supremo nasce nelle montagne del dipartimento di Huila, dove altitudine e clima favoriscono una maturazione lenta delle ciliegie. Le cooperative e le aziende familiari selezionano il raccolto con cura. Il risultato è noto per l’equilibrio tra dolcezza, caramello, frutta rossa e cioccolato: una tazza rotonda e armoniosa.",
+  3: "Santos Cerrado richiama due nomi importanti del caffè brasiliano: il porto di Santos, storico punto di partenza delle esportazioni, e il Cerrado, regione di produzione dell’altopiano. I caffè brasiliani sono spesso lavorati a secco o con metodi naturali, che valorizzano corpo e dolcezza. Qui trovi un profilo morbido, con nocciola e cacao.",
+  4: "Espresso Classico è una miscela ispirata alla tradizione dei bar italiani. L’espresso si è affermato in Italia grazie a macchine capaci di preparare una tazzina concentrata in pochi secondi, diventando un rituale quotidiano da condividere al bancone. La miscela CRAVO punta su crema ricca, corpo pieno e gusto deciso.",
+  5: "La Moka Turca si ispira al caffè preparato nella cezve: il macinato finissimo viene mescolato con acqua e scaldato lentamente, spesso fino alla formazione della schiuma. Non si filtra: la polvere si deposita sul fondo della tazzina. È un rituale lento e conviviale, famoso per la consistenza intensa e l’aroma avvolgente.",
+  6: "Haraaz Highlands proviene dalla regione montuosa di Haraz, nello Yemen, un territorio storico per la coltivazione del caffè. Le piante crescono su terrazzamenti ripidi e i raccolti sono spesso piccoli e lavorati con grande cura. In tazza questa selezione richiama frutta secca, spezie dolci e cacao, con una personalità ricca e complessa.",
+  7: "Kyoto Slow Drip si ispira al mizudashi e al caffè estratto a freddo, una preparazione apprezzata nei caffè giapponesi. L’acqua attraversa lentamente il macinato, dando una bevanda pulita e delicata, spesso meno aggressiva nell’amaro. Questa selezione è pensata per mettere in risalto aromi fini e un finale fresco.",
+  8: "Antigua Volcanic arriva idealmente dagli altopiani di Antigua, in Guatemala, una valle circondata da vulcani. I suoli di origine vulcanica, l’altitudine e le notti fresche contribuiscono allo sviluppo degli aromi. Il profilo è vellutato e bilanciato, con richiami di cacao, mandorla e spezie delicate.",
+  9: "Monsooned Malabar è legato a una lavorazione particolare della costa del Malabar, in India. Durante il monsone, i chicchi verdi vengono esposti all’aria umida per settimane: assorbono umidità e cambiano colore e profilo. Il risultato è un caffè corposo, con acidità contenuta e note speziate e legnose.",
+  10: "Sumatra Mandheling è associato all’isola indonesiana di Sumatra e al metodo di lavorazione chiamato giling basah, o ‘wet-hulling’, usato da molti produttori locali. Questa tecnica contribuisce al corpo pieno e alla bassa acidità tipici di molti caffè della zona. In tazza emergono cacao amaro, spezie e note terrose.",
+  11: "Cà Phê Việt si ispira al caffè vietnamita, spesso preparato con il phin: un piccolo filtro metallico che lascia gocciolare lentamente l’infuso nella tazza. In Vietnam è comune servirlo con latte condensato, creando una bevanda intensa e dolce. Questa selezione dal carattere deciso è adatta anche a questo rituale.",
+  12: "Kenya AA richiama i caffè selezionati per dimensione del chicco e coltivati sugli altopiani del Kenya. Le ciliegie vengono raccolte con attenzione e spesso lavorate con il metodo lavato, che esalta la brillantezza aromatica. Il risultato è vivace e succoso, con note che ricordano ribes nero e agrumi."
+};
+
+const extras = [
+  ["abbonamenti", 101, "Scoperta", "250 g al mese", 14.90, "Ogni mese un Paese diverso."],
+  ["abbonamenti", 102, "Rituale", "500 g al mese", 26.90, "La tua origine preferita, sempre in casa."],
+  ["abbonamenti", 103, "Viaggio", "2 × 250 g al mese", 29.90, "Due origini e le storie delle loro culture."],
+  ["accessori", 201, "Moka", "3 tazze", 29.90, "Il classico di casa italiano."],
+  ["accessori", 202, "V60 con filtri", "1–2 tazze", 24.90, "Per un caffè filtro pulito e aromatico."],
+  ["accessori", 203, "French press", "600 ml", 27.90, "Corpo pieno, con pochi gesti."],
+  ["accessori", 204, "Cezve", "2 tazze", 22.90, "Per preparare il caffè alla turca."],
+  ["accessori", 205, "Macinacaffè manuale", "Macine regolabili", 49.90, "Macini solo quello che ti serve."]
+].map(([group, id, name, weight, price, description]) => ({ group, id, name, weight, price, description, country: group === "abbonamenti" ? "Abbonamento" : "Accessorio", image: "logo.png" }));
 
 const euro = v => new Intl.NumberFormat("it-IT", { style: "currency", currency: "EUR" }).format(v);
 const grid = document.getElementById("productGrid");
@@ -30,7 +57,7 @@ function loadCart() {
   try {
     const data = JSON.parse(localStorage.getItem("cravo-world-cart"));
     return Array.isArray(data)
-      ? data.filter(x => products.some(p => p.id === x.id) && Number.isInteger(x.quantity) && x.quantity > 0)
+      ? data.filter(x => productById(x.id) && Number.isInteger(x.quantity) && x.quantity > 0)
       : [];
   } catch {
     return [];
@@ -42,7 +69,7 @@ function saveCart() {
 }
 
 function productById(id) {
-  return products.find(p => p.id === Number(id));
+  return [...products, ...extras].find(p => p.id === Number(id));
 }
 
 function renderProducts() {
@@ -63,7 +90,7 @@ function renderProducts() {
   grid.innerHTML = list.map(p => `
     <article class="product-card">
       <div class="product-image-wrap">
-        <img class="product-image" src="${p.image}" alt="${p.name} - ${p.country}" loading="lazy" data-detail="${p.id}">
+        <img class="product-image" src="${p.image}" alt="${p.name} - ${p.country}" onerror="this.onerror=null;this.src='logo.png'" loading="lazy" data-detail="${p.id}">
         <span class="product-tag">${p.tag}</span>
       </div>
       <div class="product-info">
@@ -120,7 +147,7 @@ function renderCart() {
         const p = productById(x.id);
         return `
           <article class="cart-item">
-            <img src="${p.image}" alt="${p.name}">
+            <img src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='logo.png'">
             <div>
               <h3>${p.name}</h3>
               <small>${p.country} · ${p.weight}</small>
@@ -166,11 +193,12 @@ function showProduct(id) {
   const doubleWeight = `${parseInt(p.weight, 10) * 2} g`;
   document.getElementById("productDialogContent").innerHTML = `
     <div class="product-detail">
-      <img src="${p.image}" alt="${p.name}">
+      <img src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='logo.png'">
       <div class="product-detail-info">
         <p class="eyebrow">${p.country.toUpperCase()} · ${p.region.toUpperCase()}</p>
         <h2>${p.name}</h2>
         <p>${p.description}</p>
+        ${coffeeStories[p.id] ? `<section class="coffee-story"><p class="eyebrow">LA STORIA DI QUESTO CAFFÈ</p><p>${coffeeStories[p.id]}</p></section>` : ""}
         <p>
           <strong>Origine:</strong> ${p.origin}<br>
           <strong>Tipo:</strong> ${p.style}<br>
@@ -278,7 +306,7 @@ document.getElementById("checkoutForm").addEventListener("submit", e => {
   saveCart();
   renderCart();
   form.reset();
-  document.getElementById("successMessage").textContent = `Grazie ${name}! Il tuo ordine ${number} è stato registrato. Questa è una conferma dimostrativa: non è stato effettuato alcun pagamento.`;
+  document.getElementById("successMessage").textContent = `Grazie ${name}! Il tuo ordine ${number} è stato registrato.`;
   successDialog.showModal();
 });
 
@@ -299,3 +327,24 @@ document.querySelectorAll("#mainNav a").forEach(a =>
 
 renderProducts();
 renderCart();
+
+["abbonamenti", "accessori"].forEach(group => {
+  const box = document.getElementById(group + "Grid");
+  box.innerHTML = extras.filter(p => p.group === group).map(p => `
+    <article class="extra-card">
+      <h3>${p.name}</h3>
+      <small>${p.weight}</small>
+      <p>${p.description}</p>
+      <div class="product-bottom">
+        <span class="product-price">${euro(p.price)}${group === "abbonamenti" ? " / mese" : ""}</span>
+        <button class="add-button" data-add="${p.id}">${group === "abbonamenti" ? "Abbonati" : "Aggiungi"}</button>
+      </div>
+    </article>`).join("");
+  box.addEventListener("click", e => {
+    const b = e.target.closest("[data-add]");
+    if (!b) return;
+    const id = Number(b.dataset.add);
+    if (group !== "abbonamenti" || !cart.some(x => x.id === id)) addToCart(id);
+    openCart();
+  });
+});
