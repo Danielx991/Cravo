@@ -1,0 +1,7 @@
+# CRAVO is a plain static site (no framework, no package manager).
+# The source files in "codice sito" have no file extensions, while the page
+# references Style.css, Script.js and logo.png. The build copies them into
+# "dist" under the names the HTML expects, with index.html as the entry page.
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp 'codice sito/html' dist/index.html && cp 'codice sito/css' dist/Style.css && cp 'codice sito/javascript' dist/Script.js && cp 'codice sito/logo.png' dist/logo.png"
+  publish = "dist"
